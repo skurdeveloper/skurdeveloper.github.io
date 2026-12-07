@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skur Developer - Official Website</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <meta name="description" content="Skur Dev is an independent game development studio based in Argentina, creating original video games.">
+
+    <style>
+       body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #00aeff;
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 65px 20px;
+    background: #0088cc;
+}
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #bbb;
+        }
+
+        section {
+            max-width: 750px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+       h2 {
+    color: white;
+}
+
+
+.games-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+        .links-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.link {
+    background: #0088cc;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.link h3 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.link p {
+    color: white;
+}
+
+.link a {
+    display: inline-block;
+    background: #005f99;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.link a:hover {
+    background: #004b77;
+}
+
+.game {
+    background: #0088cc;
+    padding: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.game img {
+    width: 100%;
+    object-fit: contain;
+    background: #0077b3;
+    border-radius: 15px;
+}
+
+.game img.vertical {
+    height: 280px;
+}
+
+.game img.horizontal {
+    height: 190px;
+}
+
+.game h3 {
+    color: white;
+    margin-bottom: 8px;
+}
+
+.game p {
+    color: white;
+}
+
+.game a {
+    display: inline-block;
+    background: #005f99;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.game a:hover {
+    background: #004b77;
+}
+
+@media (max-width: 600px) {
+    .games-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .links-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+a {
+    color: white;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #d6f2ff;
+}
+
+footer {
+    padding: 30px;
+    background: #0088cc;
+    color: white;
+}
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SKUR DEVELOPER</h1>
+        <p>Independent Game Developer from Argentina</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>
+            Skur Dev is an independent game development studio based in Argentina,
+            focused on creating video games with original and fun concepts.
+        </p>
+    </section>
+
+   
+<section>
+    <h2>My Games</h2>
+
+    <div class="games-grid">
+
+        <div class="game">
+            <img class="vertical" src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvdo.webp" alt="Ghost The 7 Kingdoms">
+            <h3>Ghost: The 7 Kingdoms</h3>
+            <p>Play as Kiro and save the kingdoms from the evil force tearing them apart..</p>
+            <a href="https://skur-developer.itch.io/ghost-t7k" target="_blank">Play Now</a>
+        </div>
+
+        <div class="game">
+            <img class="vertical" src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvk5.webp" alt="Papadones">
+            <h3>Papadones</h3>
+            <p>A frenetic and chaotic football game with quick matches and local multiplayer.</p>
+            <a href="https://skur-developer.itch.io/papadones" target="_blank">Play Now</a>
+        </div>
+
+        <div class="game">
+            <img class="horizontal" src="https://img.itch.zone/aW1nLzIyNzM4MzY2LnBuZw==/original/oBK0Uf.png" alt="ZotegoaT">
+            <h3>ZotegoaT</h3>
+            <p>A Hollow Knight fan game where you play as Zote.</p>
+            <a href="https://skur-developer.itch.io/zotegoat" target="_blank">Play Now</a>
+        </div>
+
+        <div class="game">
+            <img class="horizontal" src="https://img.itch.zone/aW1nLzIzNDA4ODA4LmpwZw==/original/Uubw%2FO.jpg" alt="Tabulakas">
+            <h3>Tabulakas</h3>
+            <p>An endless roguelike clicker featuring unique items.</p>
+            <a href="https://skur-developer.itch.io/tabulakas-the-roguelike-clicker" target="_blank">Play Now</a>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Find Us Online</h2>
+
+    <div class="links-grid">
+
+    <div class="link">
+        <h3>Linktree</h3>
+        <p>Check out all of my links here.</p>
+        <a href="https://linktr.ee/skurdev" target="_blank">Visit</a>
+    </div>
+
+    <div class="link">
+        <h3>itch.io</h3>
+        <p>Play my games here</p>
+        <a href="https://skur-developer.itch.io" target="_blank">Visit</a>
+    </div>
+
+    <div class="link">
+        <h3>YouTube</h3>
+        <p>Watch gameplay, trailers, updates and videos.</p>
+        <a href="https://www.youtube.com/@skur-developer" target="_blank">Visit</a>
+    </div>
+
+   <div class="link">
+        <h3>Subreddit</h3>
+        <p>Connect with the community and check out official updates.</p>
+        <a href="https://www.reddit.com/r/ghostthe7kingdoms/" target="_blank">Visit</a>
+    </div>
+
+    <div class="link">
+        <h3>Discord</h3>
+        <p>Join the official server, best place for getting updates.</p>
+        <a href="https://discord.gg/JkbygxyQ7K" target="_blank">Visit</a>
+    </div>
+
+    <div class="link">
+        <h3>Bandcamp</h3>
+        <p>Download my music here.</p>
+        <a href="https://skurdeveloper.bandcamp.com" target="_blank">Visit</a>
+    </div>
+
+</div>
+</section>
+
+    <footer>
+        <p>© 2026 Skur Dev. All rights reserved.</p>
+        <p>Independent Game Developer · Argentina</p>
+    </footer>
+
+</body>
+</html>
