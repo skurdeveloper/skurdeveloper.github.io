@@ -1,1 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Skur Developer — Making games with love for the ones who love to play.">
+  <title>Skur Developer</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Skur Developer home">
+      <img src="assets/favicon.png" alt="" class="brand-mark" onerror="this.style.display='none'">
+      <span>Skur Developer</span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="games.html">Games</a>
+      <a href="devlog.html">Devlog</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
 
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">INDEPENDENT GAME DEVELOPMENT</p>
+        <h1>Skur Developer</h1>
+        <p class="slogan">Making games with love for the ones who love to play.</p>
+      </div>
+      <div class="hero-accent" aria-hidden="true">
+        <span class="accent-orbit orbit-one"></span>
+        <span class="accent-orbit orbit-two"></span>
+        <span class="accent-dot"></span>
+        <span class="accent-word">SKUR<br>DEV</span>
+      </div>
+    </section>
+
+    <section class="section-wrap section-block" id="featured">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A SELECTION OF PROJECTS</p>
+          <h2>Featured Games</h2>
+        </div>
+        <a class="text-link" href="games.html">View all games <span>→</span></a>
+      </div>
+      <div class="game-grid">
+        <article class="game-card">
+          <div class="game-art art-ghost"><span>GHOST</span></div>
+          <div class="game-info">
+            <h3>Ghost: The 7 Kingdoms</h3>
+            <p>An adventure through a world divided into seven kingdoms.</p>
+            <div class="game-actions">
+              <a class="button button-primary" href="#" data-link="ghost-itch">Itch.io</a>
+              <a class="button button-outline" href="#" data-link="ghost-gamejolt">Game Jolt</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="game-art art-tabulakas"><span>TABULAKAS</span></div>
+          <div class="game-info">
+            <h3>Tabulakas</h3>
+            <p>A roguelike clicker built around board-game-inspired mechanics.</p>
+            <div class="game-actions">
+              <a class="button button-primary" href="#" data-link="tabulakas-itch">Itch.io</a>
+              <a class="button button-outline" href="#" data-link="tabulakas-gamejolt">Game Jolt</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="game-art art-papadones"><span>PAPADONES</span></div>
+          <div class="game-info">
+            <h3>Papadones</h3>
+            <p>A 2D football game featuring custom teams and local competition.</p>
+            <div class="game-actions">
+              <a class="button button-primary" href="#" data-link="papadones-itch">Itch.io</a>
+              <a class="button button-outline" href="#" data-link="papadones-gamejolt">Game Jolt</a>
+            </div>
+          </div>
+        </article>
+        <article class="game-card">
+          <div class="game-art art-zotegoat"><span>ZOTEGOAT</span></div>
+          <div class="game-info">
+            <h3>ZotegoaT</h3>
+            <p>A 2D action-adventure platformer set in a ruined insect kingdom.</p>
+            <div class="game-actions">
+              <a class="button button-primary" href="#" data-link="zotegoat-itch">Itch.io</a>
+              <a class="button button-outline" href="#" data-link="zotegoat-gamejolt">Game Jolt</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="updates-section">
+      <div class="section-wrap section-block">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">WHAT'S GOING ON</p>
+            <h2>Latest Updates</h2>
+          </div>
+          <a class="text-link" href="devlog.html">All updates <span>→</span></a>
+        </div>
+        <div id="latest-updates" class="updates-list" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="about-preview section-wrap section-block">
+      <div>
+        <p class="eyebrow">BEHIND THE GAMES</p>
+        <h2>About Skur Developer</h2>
+        <p>Independent game development, creative experiments and projects made for people who love playing games.</p>
+      </div>
+      <a class="button button-primary" href="about.html">Learn more</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">© 2026 Skur Developer. All rights reserved.</footer>
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
