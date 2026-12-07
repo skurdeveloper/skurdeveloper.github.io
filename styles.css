@@ -339,3 +339,14 @@ h2 {
   .hero-accent { display: none; }
   .section-heading { align-items: flex-start; flex-direction: column; }
 }
+
+.hero-accent {
+  display: grid;
+  place-items: center;
+}
+
+.hero-logo {
+  width: 170px;
+  height: 170px;
+  object-fit: contain;
+}
