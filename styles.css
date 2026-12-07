@@ -339,20 +339,3 @@ h2 {
   .hero-accent { display: none; }
   .section-heading { align-items: flex-start; flex-direction: column; }
 }
-
-.hero-accent {
-  width: 290px;
-  height: 230px;
-  flex: none;
-  position: relative;
-  display: grid;
-  place-items: center;
-  background: var(--pale);
-  border: 2px solid var(--blue);
-}
-
-.hero-logo {
-  width: 130px;
-  height: 130px;
-  object-fit: contain;
-}
