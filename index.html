@@ -22,63 +22,64 @@
             text-align: center;
         }
 
-     header {
-    width: 100%;
-    max-width: none;
-margin: 0;
-    padding: 18px 30px;
-    background: #00aeff;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 25px;
-}
+        header {
+            width: 100%;
+            margin: 0;
+            padding: 18px 30px;
+            background: #00aeff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
 
-.header-brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
-    color: white;
-    flex-shrink: 0;
-}
+        .header-brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: white;
+            flex-shrink: 0;
+        }
 
-.header-brand img {
-    width: 48px;
-    height: 48px;
-    object-fit: contain;
-}
+        .header-brand img {
+            width: 48px;
+            height: 48px;
+            object-fit: contain;
+        }
 
-.header-brand h1 {
-    font-size: 25px;
-    letter-spacing: 1px;
-    margin: 0;
-    color: white;
-}
+        .header-brand h1 {
+            font-size: 25px;
+            letter-spacing: 1px;
+            margin: 0;
+            color: white;
+        }
 
-nav {
-    display: flex;
-    justify-content: flex-end;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 22px;
-    padding: 10px 0;
-    background: transparent;
-}
+        nav {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 22px;
+            padding: 10px 0;
+            background: transparent;
+        }
 
-nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    font-size: 14px;
-}
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+        }
 
-nav a:hover {
-    text-decoration: underline;
-}
+        nav a:hover {
+            text-decoration: underline;
+        }
+
         section {
-            max-width: 1100px;
-            margin: 0 auto;
+            width: 100%;
+            max-width: none;
+            margin: 0;
             padding: 55px 40px;
             background: #FFFFFF;
         }
@@ -187,6 +188,7 @@ nav a:hover {
 
         /* Latest Video */
         .video-container {
+            width: 100%;
             max-width: 700px;
             margin: 0 auto;
             background: #00aeff;
@@ -208,8 +210,9 @@ nav a:hover {
         }
 
         footer {
-            max-width: 1100px;
-            margin: 0 auto;
+            width: 100%;
+            max-width: none;
+            margin: 0;
             padding: 30px;
             background: #00aeff;
             color: white;
@@ -220,57 +223,64 @@ nav a:hover {
         }
 
         @media (max-width: 650px) {
-          header {
-    flex-direction: column;
-    padding: 18px 15px;
-    gap: 12px;
-}
+            header {
+                flex-direction: column;
+                padding: 18px 15px;
+                gap: 12px;
+            }
 
-.header-brand h1 {
-    font-size: 22px;
-}
+            .header-brand h1 {
+                font-size: 22px;
+            }
 
-.header-brand img {
-    width: 40px;
-    height: 40px;
-}
+            .header-brand img {
+                width: 40px;
+                height: 40px;
+            }
 
-nav {
-    justify-content: center;
-    gap: 15px;
-}
+            nav {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            section {
+                padding: 40px 20px;
+            }
+
+            .games-grid,
+            .links-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
 
 <body>
 
-   <header>
+    <header>
+        <a href="#" class="header-brand">
+            <img src="favicon.png" alt="Skur Dev Logo">
+            <h1>SKUR DEVELOPER</h1>
+        </a>
 
-    <a href="#" class="header-brand">
-        <img src="favicon.png" alt="Skur Dev Logo">
-        <h1>SKUR DEVELOPER</h1>
-    </a>
-
-    <nav>
-        <a href="#about">About Me</a>
-        <a href="#games">My Games</a>
-        <a href="#latest-video">Latest Video</a>
-        <a href="#news">News</a>
-        <a href="#socials">Socials</a>
-    </nav>
-
-</header>
+        <nav>
+            <a href="#about">About Me</a>
+            <a href="#games">My Games</a>
+            <a href="#latest-video">Latest Video</a>
+            <a href="#news">News</a>
+            <a href="#socials">Socials</a>
+        </nav>
+    </header>
 
     <section id="about">
         <h2>About Me</h2>
         <p>
-            I'm an indie game developer from Rosario, Argentina, 
-            with an aim to create unique and memorable video games 
-            with original features, aswell as fun gameplay and 
+            I'm an indie game developer from Rosario, Argentina,
+            with an aim to create unique and memorable video games
+            with original features, aswell as fun gameplay and
             distinct and colorful artstyles.
         </p>
-      
     </section>
 
     <section id="games">
@@ -282,10 +292,10 @@ nav {
                 <img class="vertical" src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvdo.webp" alt="Ghost The 7 Kingdoms">
                 <h3>Ghost: The 7 Kingdoms</h3>
                 <p>
-                    Ghost: The 7 Kingdoms is set in a world divided into seven kingdoms, 
-                    as tensions rise and stability begins to break apart. 
-                    You play as Kiro, a ghost traveling through the kingdoms aiming 
-                    to collect the seven gems to save the world from the evil force 
+                    Ghost: The 7 Kingdoms is set in a world divided into seven kingdoms,
+                    as tensions rise and stability begins to break apart.
+                    You play as Kiro, a ghost traveling through the kingdoms aiming
+                    to collect the seven gems to save the world from the evil force
                     that's tearing it apart.
                 </p>
                 <a href="https://skur-developer.itch.io/ghost-t7k" target="_blank">Play Now</a>
@@ -295,12 +305,12 @@ nav {
                 <img class="vertical" src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvk5.webp" alt="Papadones">
                 <h3>Papadones</h3>
                 <p>
-                    Papadones is a 2D frenetic football game featuring big-headed characters, 
-                    quick and intense matches and a wide variety of teams. Inspired by early 
-                    internet football games like dVadi, it offers a chaotic experience where 
+                    Papadones is a 2D frenetic football game featuring big-headed characters,
+                    quick and intense matches and a wide variety of teams. Inspired by early
+                    internet football games like dVadi, it offers a chaotic experience where
                     players and their friends compete in short matches.
                     Featuring a big roster of teams, including clubs from the Argentine football
-                    league, fictional teams and some obscure ones, Papadones combines 
+                    league, fictional teams and some obscure ones, Papadones combines
                     fun gameplay with colorful and vibrant visuals.
                 </p>
                 <a href="https://skur-developer.itch.io/papadones" target="_blank">Play Now</a>
@@ -310,9 +320,9 @@ nav {
                 <img class="horizontal" src="https://img.itch.zone/aW1nLzIyNzM4MzY2LnBuZw==/original/oBK0Uf.png" alt="ZotegoaT">
                 <h3>ZotegoaT</h3>
                 <p>
-                    Zotegoat is a 2D action-adventure platformer and a parody of Hollow Knight. 
-                    Set in a ruined kingdom inhabited by insects, players explore caves, 
-                    cities, and encounter diverse enemies. Featuring a rough and hand-drawn artstyle, 
+                    Zotegoat is a 2D action-adventure platformer and a parody of Hollow Knight.
+                    Set in a ruined kingdom inhabited by insects, players explore caves,
+                    cities, and encounter diverse enemies. Featuring a rough and hand-drawn artstyle,
                     the game offers a new adventure in the world of Hollow Knight
                 </p>
                 <a href="https://skur-developer.itch.io/zotegoat" target="_blank">Play Now</a>
@@ -322,9 +332,9 @@ nav {
                 <img class="horizontal" src="https://img.itch.zone/aW1nLzIzNDA4ODA4LmpwZw==/original/Uubw%2FO.jpg" alt="Tabulakas">
                 <h3>Tabulakas</h3>
                 <p>
-                    A roguelike clicker game inspired by popular board games and video games, 
-                    combining clicker mechanics with strategy and deckbuilding. Players must 
-                    beat each round by clicking and use the money they earn to build and 
+                    A roguelike clicker game inspired by popular board games and video games,
+                    combining clicker mechanics with strategy and deckbuilding. Players must
+                    beat each round by clicking and use the money they earn to build and
                     improve their loadouts.
                 </p>
                 <a href="https://skur-developer.itch.io/tabulakas-the-roguelike-clicker" target="_blank">Play Now</a>
@@ -374,7 +384,7 @@ nav {
                 <h3>Tabulakas II</h3>
                 <p>
                     The sequel of the Roguelike Clicker is
-                    now officially in development. Get 
+                    now officially in development. Get
                     ready for THE Roguelike Clicker.
                 </p>
             </div>
