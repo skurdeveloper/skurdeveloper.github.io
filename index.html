@@ -17,24 +17,25 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background: #FFFFFF;
+            background: #003653;
             color: #111111;
             text-align: center;
         }
 
-       header {
-    width: 100%;
-    margin: 0;
-    padding: 0;
-    background: #FFFFFF;
-    border-bottom: 3px solid #00aeff;
-}
+        header {
+            width: 100%;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0;
+            background: #FFFFFF;
+            border-bottom: 3px solid #00aeff;
+        }
 
-header img {
-    display: block;
-    width: 100%;
-    height: auto;
-}
+        header img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
 
         header h1 {
             font-size: 48px;
@@ -54,6 +55,8 @@ header img {
             gap: 25px;
             padding: 15px;
             background: #00aeff;
+            max-width: 1100px;
+            margin: 0 auto;
         }
 
         nav a {
@@ -68,9 +71,10 @@ header img {
         }
 
         section {
-            max-width: 850px;
-            margin: 55px auto;
-            padding: 0 20px;
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 55px 40px;
+            background: #FFFFFF;
         }
 
         h2 {
@@ -198,10 +202,11 @@ header img {
         }
 
         footer {
+            max-width: 1100px;
+            margin: 0 auto;
             padding: 30px;
             background: #00aeff;
             color: white;
-            margin-top: 60px;
         }
 
         footer p {
@@ -211,6 +216,10 @@ header img {
         @media (max-width: 650px) {
             header h1 {
                 font-size: 36px;
+            }
+
+            section {
+                padding: 40px 20px;
             }
 
             .games-grid,
@@ -229,8 +238,8 @@ header img {
 <body>
 
     <header>
-    <img src="https://img.itch.zone/aW1nLzIyODYwMDA4LmpwZw==/original/Bcfpm7.jpg" alt="Skur Developer Banner">
-</header>
+        <img src="https://img.itch.zone/aW1nLzIyODYwMDA4LmpwZw==/original/Bcfpm7.jpg" alt="Skur Developer Banner">
+    </header>
 
     <nav>
         <a href="#about">About Me</a>
@@ -421,3 +430,4 @@ header img {
 
 </body>
 </html>
+
