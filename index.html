@@ -159,12 +159,13 @@
             padding: 25px 0;
         }
 
-        .games-track {
-            display: flex;
-            width: max-content;
-            animation: games-scroll 45s linear infinite;
-        }
-
+       .games-track {
+    display: flex;
+    width: max-content;
+    animation: games-scroll 45s linear infinite;
+    will-change: transform;
+    transform: translate3d(0, 0, 0);
+}
         .games-group {
             display: flex;
             flex-shrink: 0;
@@ -193,6 +194,7 @@
             object-fit: cover;
             display: block;
             transition: filter 0.3s ease;
+              backface-visibility: hidden;
         }
 
         .game-cover::after {
