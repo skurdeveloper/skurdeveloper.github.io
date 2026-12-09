@@ -260,29 +260,60 @@
         }
 
         /* News */
-        .news-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
-            text-align: left;
-        }
+      
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
 
-        .news-item {
-            background: #00aeff;
-            padding: 20px;
-            border-radius: 12px;
-            color: white;
-        }
+.news-entry {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
 
-        .news-item h3 {
-            color: white;
-            margin-top: 0;
-        }
+.news-entry:nth-child(even) {
+    flex-direction: row-reverse;
+}
 
-        .news-item p {
-            color: white;
-            line-height: 1.6;
-            margin-bottom: 0;
+.news-image {
+    width: 240px;
+    aspect-ratio: 4 / 3;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+.news-content {
+    flex: 1;
+}
+
+.news-date {
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.news-content h3 {
+    margin: 0 0 10px;
+}
+
+.news-content p {
+    margin: 0;
+}
+
+@media (max-width: 650px) {
+    .news-entry {
+        gap: 15px;
+    }
+
+    .news-image {
+        width: 35%;
+    }
+}
+
         }
 
         .news-date {
@@ -535,12 +566,19 @@
     </section>
 
     <!-- Latest News -->
-    <section id="news">
-        <h2>Latest News</h2>
+   
+<!-- Latest News -->
+<section id="news">
+    <h2>Latest News</h2>
 
-        <div class="news-grid">
+    <div class="news-list">
 
-            <div class="news-item">
+        <div class="news-entry">
+            <img class="news-image"
+                 src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4l6WLhwXhvsjm8ItKJpqkejBE9LAIEM37Ud2iYeqYkA&s=10"
+                 alt="Ghost: Origins">
+
+            <div class="news-content">
                 <div class="news-date">08/12/2026</div>
                 <h3>5 Years of Skur Developer!</h3>
                 <p>
@@ -549,8 +587,14 @@
                     years since my first game.
                 </p>
             </div>
+        </div>
 
-            <div class="news-item">
+        <div class="news-entry">
+            <img class="news-image"
+                 src="https://i3.ytimg.com/vi/So4CjMFcq4E/maxresdefault.jpg"
+                 alt="Tabulakas II">
+
+            <div class="news-content">
                 <div class="news-date">06/12/2026</div>
                 <h3>Tabulakas II</h3>
                 <p>
@@ -559,8 +603,14 @@
                     ready for THE Roguelike Clicker.
                 </p>
             </div>
+        </div>
 
-            <div class="news-item">
+        <div class="news-entry">
+            <img class="news-image"
+                 src="https://static.nofluffjobs.com/companies/logos/original/av_20220515_233637.png"
+                 alt="Game Jolt">
+
+            <div class="news-content">
                 <div class="news-date">03/12/2026</div>
                 <h3>Game Jolt</h3>
                 <p>
@@ -569,9 +619,11 @@
                     started posting games, I'm @skurdev there.
                 </p>
             </div>
-
         </div>
-    </section>
+
+    </div>
+</section>
+
 
     <!-- Socials -->
     <section id="socials">
