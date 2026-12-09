@@ -1,1 +1,732 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Games - Skur Developer</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<meta name="description" content="Explore all games created by Skur Developer.">
+
+<style>
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0088cc;
+    color: #111;
+}
+
+/* Header */
+
+header {
+    width: 100%;
+    padding: 18px 30px;
+    background: #00aeff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+    flex-shrink: 0;
+}
+
+.header-brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.header-brand h1 {
+    font-size: 25px;
+    letter-spacing: 1px;
+    margin: 0;
+    color: white;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Page title */
+
+.page-title {
+    background: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.page-title h2 {
+    color: #00aeff;
+    font-size: 36px;
+    margin: 0;
+}
+
+/* Game sections */
+
+.game-section {
+    --section-color: #00aeff;
+    --title-color: white;
+    --text-color: white;
+    --button-bg: white;
+    --button-text: #0088cc;
+
+    display: flex;
+    width: 100%;
+    min-height: 340px;
+    background: var(--section-color);
+    color: var(--text-color);
+    overflow: hidden;
+}
+
+.game-section:nth-child(even) {
+    --section-color: white;
+    --title-color: #0088cc;
+    --text-color: #111111;
+    --button-bg: #00aeff;
+    --button-text: white;
+
+    flex-direction: row-reverse;
+}
+
+/* Gameplay image */
+
+.game-image {
+    position: relative;
+    flex: 0 0 48%;
+    min-height: 340px;
+    overflow: hidden;
+    background: var(--section-color);
+}
+
+.game-image img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Fade towards the outside edge */
+
+.game-section:nth-child(odd) .game-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to right,
+        var(--section-color) 0%,
+        transparent 48%
+    );
+    pointer-events: none;
+}
+
+.game-section:nth-child(even) .game-image::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to left,
+        var(--section-color) 0%,
+        transparent 48%
+    );
+    pointer-events: none;
+}
+
+/* Game information */
+
+.game-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 45px 6%;
+    text-align: left;
+    min-width: 0;
+}
+
+.game-info h2 {
+    color: var(--title-color);
+    font-size: 30px;
+    margin: 0 0 7px;
+}
+
+.game-genres {
+    color: var(--text-color);
+    font-size: 12px;
+    opacity: 0.85;
+    margin-bottom: 18px;
+}
+
+.game-description {
+    color: var(--text-color);
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0 0 22px;
+    max-width: 650px;
+}
+
+/* Platform buttons */
+
+.platform-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.platform-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 15px;
+    background: var(--button-bg);
+    color: var(--button-text);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.platform-button:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+.platform-mark {
+    font-size: 13px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.placeholder {
+    opacity: 0.55;
+    cursor: default;
+}
+
+.placeholder:hover {
+    transform: none;
+    opacity: 0.55;
+}
+
+.coming-soon {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.coming-soon:hover {
+    transform: none;
+    opacity: 0.65;
+}
+
+/* Coming soon final section */
+
+.final-game {
+    min-height: 250px;
+}
+
+/* Footer */
+
+footer {
+    width: 100%;
+    padding: 25px 40px;
+    background: #00aeff;
+    color: white;
+}
+
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.footer-info {
+    text-align: left;
+}
+
+.footer-info p {
+    margin: 0 0 5px;
+    font-weight: bold;
+}
+
+.footer-info small {
+    font-size: 12px;
+    color: #eaf8ff;
+}
+
+.footer-button {
+    display: inline-block;
+    background: white;
+    color: #0088cc;
+    padding: 11px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Mobile */
+
+@media (max-width: 750px) {
+    header {
+        flex-direction: column;
+        padding: 18px 15px;
+        gap: 12px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .game-section,
+    .game-section:nth-child(even) {
+        flex-direction: column;
+    }
+
+    .game-image {
+        flex: none;
+        width: 100%;
+        min-height: 230px;
+    }
+
+    .game-section:nth-child(odd) .game-image::after,
+    .game-section:nth-child(even) .game-image::after {
+        background: linear-gradient(
+            to bottom,
+            transparent 55%,
+            var(--section-color) 100%
+        );
+    }
+
+    .game-info {
+        padding: 25px 25px 35px;
+    }
+
+    .game-info h2 {
+        font-size: 25px;
+    }
+
+    .page-title h2 {
+        font-size: 30px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-info {
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+
+<header>
+    <a href="index.html" class="header-brand">
+        <img src="favicon.png" alt="Skur Developer logo">
+        <h1>SKUR DEVELOPER</h1>
+    </a>
+
+    <nav>
+        <a href="about.html">About Me</a>
+        <a href="games.html">My Games</a>
+        <a href="news.html">News</a>
+        <a href="socials.html">Socials</a>
+    </nav>
+</header>
+
+<!-- Page title -->
+
+<div class="page-title">
+    <h2>My Games</h2>
+</div>
+
+<main>
+
+<!-- 1. TABULAKAS -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssTab.png" alt="Tabulakas gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Tabulakas: The Roguelike Clicker</h2>
+        <div class="game-genres">Strategy · Roguelike · Clicker</div>
+        <p class="game-description">
+            The neverending fun of Balatro combined with the simplicity
+            of a clicker. Collect items, build your strategy and make
+            your way through the rounds!
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/tabulakas-the-roguelike-clicker" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <!-- TODO: Replace Game Jolt link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">GJ · Game Jolt</a>
+            <!-- TODO: Replace IGDB link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">IGDB</a>
+        </div>
+    </div>
+</section>
+
+<!-- 2. GHOST THE 7 KINGDOMS -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssGhost.png" alt="Ghost The 7 Kingdoms gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Ghost: The 7 Kingdoms</h2>
+        <div class="game-genres">Platformer · Adventure · RPG</div>
+        <p class="game-description">
+            Help Kiro travel through seven kingdoms in a retro-inspired
+            platforming adventure. Explore different stages, face enemies
+            and discover the secrets of this world.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/ghost-t7k" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <!-- TODO: Replace Game Jolt link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">GJ · Game Jolt</a>
+            <!-- TODO: Replace IGDB link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">IGDB</a>
+        </div>
+    </div>
+</section>
+
+<!-- 3. PAPADONES -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssPap.png" alt="Papadones gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Papadones</h2>
+        <div class="game-genres">Sports · Football · Multiplayer</div>
+        <p class="game-description">
+            A chaotic head-to-head football game featuring oversized
+            characters, different teams and plenty of competitive fun.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/papadones" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <!-- TODO: Replace Game Jolt link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">GJ · Game Jolt</a>
+            <!-- TODO: Replace IGDB link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">IGDB</a>
+        </div>
+    </div>
+</section>
+
+<!-- 4. ZOTEGOAT -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssZto.png" alt="ZotegoaT gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>ZotegoaT</h2>
+        <div class="game-genres">Adventure · Platformer · Survival</div>
+        <p class="game-description">
+            An adventure through a ruined kingdom of insects and heroes.
+            Explore caverns, battle strange creatures and forge your own path.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/zotegoat" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <!-- TODO: Replace Game Jolt link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">GJ · Game Jolt</a>
+            <!-- TODO: Replace IGDB link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">IGDB</a>
+        </div>
+    </div>
+</section>
+
+<!-- 5. TRIFECTA ADVENTURES -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssTri.png" alt="Trifecta Adventures gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Trifecta Adventures</h2>
+        <div class="game-genres">Platformer · Co-op · Puzzle</div>
+        <p class="game-description">
+            Two players, three characters and one unusual adventure.
+            Work together to explore an ancient temple and overcome
+            its challenges.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/trifecta-adventures" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <!-- TODO: Replace Game Jolt link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">GJ · Game Jolt</a>
+            <!-- TODO: Replace IGDB link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">IGDB</a>
+        </div>
+    </div>
+</section>
+
+<!-- 6. LITTLE DEVIL -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssLD.png" alt="Little Devil Jump Collector gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Little Devil: Jump Collector</h2>
+        <div class="game-genres">Platformer · Arcade · Retro</div>
+        <p class="game-description">
+            Play as a little devil in this retro-styled platformer.
+            Collect coins to fuel your jumps and make your way through
+            challenging levels.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/little-devil-jump-collector" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <!-- TODO: Replace Game Jolt link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">GJ · Game Jolt</a>
+            <!-- TODO: Replace IGDB link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">IGDB</a>
+        </div>
+    </div>
+</section>
+
+<!-- 7. CUBEX -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssCube.png" alt="CubeX gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>CubeX</h2>
+        <div class="game-genres">Arcade · Platformer · Endless</div>
+        <p class="game-description">
+            An infinite arcade showdown inspired by classic games.
+            Dodge, weave and teleport across the screen to outmaneuver
+            your enemies.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/cubex" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <!-- TODO: Replace Game Jolt link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">GJ · Game Jolt</a>
+            <!-- TODO: Replace IGDB link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">IGDB</a>
+        </div>
+    </div>
+</section>
+
+<!-- 8. GHOST MOBILE -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssGMob.png" alt="Ghost The 7 Kingdoms Mobile gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Ghost: The 7 Kingdoms Mobile</h2>
+        <div class="game-genres">Platformer · Adventure · RPG</div>
+        <p class="game-description">
+            Take the adventure of the Seven Kingdoms anywhere.
+            A mobile version of Ghost: The 7 Kingdoms.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/ghost-the-7-kingdoms-mobile" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <!-- TODO: Replace IGDB link -->
+            <a class="platform-button placeholder" href="#" onclick="return false;">IGDB</a>
+        </div>
+    </div>
+</section>
+
+<!-- 9. SNEAK PLAY -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssSneak.png" alt="Sneak Play gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Sneak Play</h2>
+        <div class="game-genres">Stealth · Action · Indie</div>
+        <p class="game-description">
+            A small game project by Skur Developer.
+            Discover Sneak Play and give it a try!
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/sneak-play" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- 10. GHOST ORIGINS -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssOrig.png" alt="Ghost Origins gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Ghost: Origins</h2>
+        <div class="game-genres">Platformer · Adventure · Prototype</div>
+        <p class="game-description">
+            The original journey that started the Ghost series.
+            Discover the early version of Kiro's adventure.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/ghostorigins" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+            <span class="platform-button coming-soon">GJ · Coming Soon</span>
+        </div>
+    </div>
+</section>
+
+<!-- 11. GHOST ORIGINS LEVEL MAKER -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssOLM.png" alt="Ghost Origins Level Maker gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Ghost: Origins Level Maker</h2>
+        <div class="game-genres">Level Editor · Platformer · Creation</div>
+        <p class="game-description">
+            Build your own levels using the original Ghost experience.
+            Create and experiment with your own stages.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/ghost-origins-level-maker" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- 12. GHOST LEGACY BUILD -->
+
+<section class="game-section">
+    <div class="game-image">
+        <img src="screenshots/ssLegacy.png" alt="Ghost Legacy Build gameplay">
+    </div>
+
+    <div class="game-info">
+        <h2>Ghost: Legacy Build</h2>
+        <div class="game-genres">Platformer · Retro · Prototype</div>
+        <p class="game-description">
+            The original version of Ghost: The 7 Kingdoms.
+            Take a look at the early beginnings of the project.
+        </p>
+
+        <div class="platform-buttons">
+            <a class="platform-button" href="https://skur-developer.itch.io/ghost-legacy-build" target="_blank" rel="noopener noreferrer">
+                <span class="platform-mark">i</span> itch.io
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- 13. TABULAKAS II -->
+
+<section class="game-section final-game">
+    <div class="game-image">
+        <img src="screenshots/ssTab2.png" alt="Tabulakas II preview">
+    </div>
+
+    <div class="game-info">
+        <h2>Tabulakas II: RogueClicker</h2>
+        <div class="game-genres">Roguelike · Clicker · Strategy</div>
+        <p class="game-description">
+            The next chapter of the Roguelike Clicker.
+            Get ready for THE Roguelike Clicker.
+        </p>
+
+        <div class="platform-buttons">
+            <span class="platform-button coming-soon">Coming Soon</span>
+        </div>
+    </div>
+</section>
+
+</main>
+
+<!-- Footer -->
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-info">
+            <p>© 2026 Skur Developer</p>
+            <small>Independent game developer from Argentina.</small>
+        </div>
+
+        <a class="footer-button" href="mailto:skurdev@gmail.com">
+            Contact Me
+        </a>
+    </div>
+</footer>
+
+</body>
+</html>
