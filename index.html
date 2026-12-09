@@ -13,6 +13,22 @@
             box-sizing: border-box;
             scroll-behavior: smooth;
         }
+        .video-button {
+    display: inline-block;
+    background: #00aeff;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 8px;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.video-button:hover {
+    background: #0088cc;
+    transform: translateY(-3px);
+}
 
         body {
             margin: 0;
@@ -600,11 +616,10 @@
         </div>
 
         <div class="video-description">
-            <h3>More from Skur Dev</h3>
-            <p>Check out my latest videos, trailers and showcases.</p>
-            <a href="https://www.youtube.com/@skur-developer" target="_blank">Visit my channel</a>
-        </div>
-    </section>
+    <h3>More of my videos</h3>
+    <p>Check out videos, trailers and showcases.</p>
+    <a class="video-button" href="https://www.youtube.com/@skur-developer" target="_blank" rel="noopener noreferrer">Visit my channel</a>
+</div>
 
     <!-- Latest News -->
    
