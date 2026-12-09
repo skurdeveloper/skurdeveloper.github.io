@@ -14,139 +14,6 @@
             scroll-behavior: smooth;
         }
 
-        /* My Games */
-.games-carousel {
-    width: 100%;
-    overflow: hidden;
-    padding: 20px 0;
-}
-
-.games-track {
-    display: flex;
-    width: max-content;
-    gap: 28px;
-    animation: games-scroll 35s linear infinite;
-}
-
-.games-carousel:hover .games-track {
-    animation-play-state: paused;
-}
-
-.game-cover {
-    display: block;
-    flex: 0 0 190px;
-    width: 190px;
-    aspect-ratio: 3 / 4;
-    border-radius: 10px;
-    overflow: hidden;
-    transition: transform 0.3s ease;
-}
-
-.game-cover:hover {
-    transform: scale(1.08);
-    z-index: 2;
-}
-
-.game-cover img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-}
-
-@keyframes games-scroll {
-    from {
-        transform: translateX(0);
-    }
-    to {
-        transform: translateX(-50%);
-    }
-}
-
-@media (max-width: 650px) {
-    .game-cover {
-        flex-basis: 150px;
-        width: 150px;
-    }
-}
-.about-gallery img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0;
-    transition: opacity 1s ease-in-out;
-    transform: scale(1.12) translateX(0);
-}
-
-.about-gallery img.active {
-    opacity: 1;
-    animation: slow-pan 9s ease-in-out forwards;
-}
-
-@keyframes slow-pan {
-    0% {
-        transform: scale(1.12) translateX(-2%);
-    }
-    100% {
-        transform: scale(1.12) translateX(2%);
-    }
-}
-        
-/* About Me */
-.about-container {
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 55px;
-    text-align: left;
-}
-
-.about-text h2 {
-    margin-top: 0;
-}
-
-.about-text p {
-    line-height: 1.7;
-}
-
-.about-gallery {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 4.5 / 3;
-    overflow: hidden;
-    border-radius: 14px;
-    background: #0088cc;
-}
-
-.about-gallery img {
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0;
-    transition: opacity 1s ease-in-out;
-}
-
-.about-gallery img.active {
-    opacity: 1;
-}
-
-@media (max-width: 650px) {
-    .about-container {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .about-gallery {
-        aspect-ratio: 5 / 4;
-    }
-}
-
-
         body {
             margin: 0;
             font-family: Arial, sans-serif;
@@ -155,6 +22,7 @@
             text-align: center;
         }
 
+        /* Header */
         header {
             width: 100%;
             margin: 0;
@@ -209,6 +77,7 @@
             text-decoration: underline;
         }
 
+        /* General sections */
         section {
             width: 100%;
             max-width: none;
@@ -227,96 +96,142 @@
             line-height: 1.7;
         }
 
-        .games-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 20px;
-        }
-
-        .links-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
-
-        .game, .link, .news-item {
-            background: #00aeff;
-            padding: 18px;
-            border-radius: 12px;
-            color: white;
-        }
-
-        .game {
-            overflow: hidden;
-        }
-
-        .game img {
+        /* About Me */
+        .about-container {
             width: 100%;
-            object-fit: contain;
-            background: #0088cc;
-            border-radius: 12px;
-        }
-
-        .game img.vertical {
-            height: 280px;
-        }
-
-        .game img.horizontal {
-            height: 190px;
-        }
-
-        .game h3, .link h3 {
-            color: white;
-            margin-bottom: 8px;
-        }
-
-        .game p, .link p {
-            color: white;
-            line-height: 1.5;
-        }
-
-        .game a, .link a {
-            display: inline-block;
-            background: #FFFFFF;
-            color: #0088cc;
-            padding: 10px 16px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 5px;
-        }
-
-        .game a:hover, .link a:hover {
-            background: #e5f7ff;
-        }
-
-        .news-grid {
             display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 15px;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 55px;
             text-align: left;
         }
 
-        .news-item {
-            padding: 20px;
-        }
-
-        .news-item h3 {
-            color: white;
+        .about-text h2 {
             margin-top: 0;
         }
 
-        .news-item p {
-            color: white;
-            line-height: 1.6;
-            margin-bottom: 0;
+        .about-text p {
+            line-height: 1.7;
         }
 
-        .news-date {
-            font-size: 12px;
+        .about-gallery {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 4.5 / 3;
+            overflow: hidden;
+            border-radius: 14px;
+            background: #0088cc;
+        }
+
+        .about-gallery img {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            transform: scale(1.12) translateX(0);
+        }
+
+        .about-gallery img.active {
+            opacity: 1;
+            animation: slow-pan 9s ease-in-out forwards;
+        }
+
+        @keyframes slow-pan {
+            0% {
+                transform: scale(1.12) translateX(-2%);
+            }
+            100% {
+                transform: scale(1.12) translateX(2%);
+            }
+        }
+
+        /* My Games */
+        .games-heading {
+            text-align: right;
+        }
+
+        .games-carousel {
+            width: 100%;
+            overflow: hidden;
+            padding: 25px 0;
+        }
+
+        .games-track {
+            display: flex;
+            width: max-content;
+            animation: games-scroll 45s linear infinite;
+        }
+
+        .games-group {
+            display: flex;
+            flex-shrink: 0;
+            gap: 28px;
+            padding-right: 28px;
+        }
+
+        .games-carousel:hover .games-track {
+            animation-play-state: paused;
+        }
+
+        .game-cover {
+            position: relative;
+            display: block;
+            flex: 0 0 190px;
+            width: 190px;
+            aspect-ratio: 3 / 4;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .game-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: filter 0.3s ease;
+        }
+
+        .game-cover::after {
+            content: attr(data-title);
+            position: absolute;
+            inset: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+            color: white;
+            font-size: 19px;
             font-weight: bold;
-            opacity: 0.85;
-            margin-bottom: 10px;
+            text-align: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            pointer-events: none;
+        }
+
+        .game-cover:hover {
+            transform: scale(1.08);
+            z-index: 2;
+        }
+
+        .game-cover:hover img {
+            filter: brightness(0.78);
+        }
+
+        .game-cover:hover::after {
+            opacity: 1;
+        }
+
+        @keyframes games-scroll {
+            from {
+                transform: translateX(0);
+            }
+            to {
+                transform: translateX(-50%);
+            }
         }
 
         /* Latest Video */
@@ -342,6 +257,79 @@
             line-height: 1.6;
         }
 
+        /* News */
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            text-align: left;
+        }
+
+        .news-item {
+            background: #00aeff;
+            padding: 20px;
+            border-radius: 12px;
+            color: white;
+        }
+
+        .news-item h3 {
+            color: white;
+            margin-top: 0;
+        }
+
+        .news-item p {
+            color: white;
+            line-height: 1.6;
+            margin-bottom: 0;
+        }
+
+        .news-date {
+            font-size: 12px;
+            font-weight: bold;
+            opacity: 0.85;
+            margin-bottom: 10px;
+        }
+
+        /* Socials */
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .link {
+            background: #00aeff;
+            padding: 18px;
+            border-radius: 12px;
+            color: white;
+        }
+
+        .link h3 {
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .link p {
+            color: white;
+            line-height: 1.5;
+        }
+
+        .link a {
+            display: inline-block;
+            background: #FFFFFF;
+            color: #0088cc;
+            padding: 10px 16px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 5px;
+        }
+
+        .link a:hover {
+            background: #e5f7ff;
+        }
+
+        /* Footer */
         footer {
             width: 100%;
             max-width: none;
@@ -355,6 +343,7 @@
             margin: 8px;
         }
 
+        /* Mobile */
         @media (max-width: 650px) {
             header {
                 flex-direction: column;
@@ -380,9 +369,22 @@
                 padding: 40px 20px;
             }
 
-            .games-grid,
-            .links-grid,
-            .news-grid {
+            .about-container {
+                grid-template-columns: 1fr;
+                gap: 25px;
+            }
+
+            .about-gallery {
+                aspect-ratio: 5 / 4;
+            }
+
+            .game-cover {
+                flex-basis: 150px;
+                width: 150px;
+            }
+
+            .news-grid,
+            .links-grid {
                 grid-template-columns: 1fr;
             }
         }
@@ -406,85 +408,109 @@
         </nav>
     </header>
 
-   
-<section id="about">
+    <!-- About Me -->
+    <section id="about">
 
-    <div class="about-container">
+        <div class="about-container">
 
-        <div class="about-text">
-            <h2>About Me</h2>
+            <div class="about-text">
+                <h2>About Me</h2>
 
-            <p>
-                I'm an indie game developer from Rosario, Argentina,
-                with an aim to create unique and memorable video games
-                with original features, aswell as fun gameplay and
-                distinct and colorful artstyles.
-            </p>
-        </div>
+                <p>
+                    I'm an indie game developer from Rosario, Argentina,
+                    with an aim to create unique and memorable video games
+                    with original features, aswell as fun gameplay and
+                    distinct and colorful artstyles.
+                </p>
+            </div>
 
-        <div class="about-gallery">
-            <img src="screenshots/SCREENSHOT7.png" class="active" alt="Skur Dev game screenshot">
-            <img src="screenshots/SCREENSHOT2.png" alt="Skur Dev game screenshot">
-            <img src="screenshots/SCREENSHOT3.png" alt="Skur Dev game screenshot">
-            <img src="screenshots/SCREENSHOT4.png" alt="Skur Dev game screenshot">
-            <img src="screenshots/SCREENSHOT5.png" alt="Skur Dev game screenshot">
-            <img src="screenshots/SCREENSHOT6.png" alt="Skur Dev game screenshot">
-        </div>
-
-    </div>
-
-</section>
-
-   <section id="games">
-
-    <h2>My Games</h2>
-
-    <div class="games-carousel">
-
-        <div class="games-track">
-
-            <!-- Original covers -->
-
-            <a href="games.html" class="game-cover">
-                <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvdo.webp" alt="Ghost: The 7 Kingdoms">
-            </a>
-
-            <a href="games.html" class="game-cover">
-                <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvk5.webp" alt="Papadones">
-            </a>
-
-            <a href="games.html" class="game-cover">
-                <img src="https://kotaku.com/igdb/image/upload/t_cover_big_2x/codvnk.jpg" alt="ZotegoaT">
-            </a>
-
-            <a href="games.html" class="game-cover">
-                <img src="https://i.redd.it/nip02vjjae6i1.png" alt="Tabulakas">
-            </a>
-
-
-            <!-- Duplicated covers for infinite scrolling -->
-
-            <a href="games.html" class="game-cover" aria-hidden="true" tabindex="-1">
-                <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvdo.webp" alt="">
-            </a>
-
-            <a href="games.html" class="game-cover" aria-hidden="true" tabindex="-1">
-                <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvk5.webp" alt="">
-            </a>
-
-            <a href="games.html" class="game-cover" aria-hidden="true" tabindex="-1">
-                <img src="https://img.itch.zone/aW1nLzIyNzM4MzY2LnBuZw==/original/oBK0Uf.png" alt="">
-            </a>
-
-            <a href="games.html" class="game-cover" aria-hidden="true" tabindex="-1">
-                <img src="https://img.itch.zone/aW1nLzIzNDA4ODA4LmpwZw==/original/Uubw%2FO.jpg" alt="">
-            </a>
+            <div class="about-gallery">
+                <img src="screenshots/SCREENSHOT7.png" class="active" alt="Skur Dev game screenshot">
+                <img src="screenshots/SCREENSHOT2.png" alt="Skur Dev game screenshot">
+                <img src="screenshots/SCREENSHOT3.png" alt="Skur Dev game screenshot">
+                <img src="screenshots/SCREENSHOT4.png" alt="Skur Dev game screenshot">
+                <img src="screenshots/SCREENSHOT5.png" alt="Skur Dev game screenshot">
+                <img src="screenshots/SCREENSHOT6.png" alt="Skur Dev game screenshot">
+            </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
+    <!-- My Games -->
+    <section id="games">
+
+        <h2 class="games-heading">My Games</h2>
+
+        <div class="games-carousel">
+
+            <div class="games-track">
+
+                <!-- First group -->
+                <div class="games-group">
+
+                    <a href="games.html" class="game-cover" data-title="Ghost: The 7 Kingdoms">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvdo.webp" alt="Ghost: The 7 Kingdoms">
+                    </a>
+
+                    <a href="games.html" class="game-cover" data-title="Papadones">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvk5.webp" alt="Papadones">
+                    </a>
+
+                    <a href="games.html" class="game-cover" data-title="ZotegoaT">
+                        <img src="https://kotaku.com/igdb/image/upload/t_cover_big_2x/codvnk.jpg" alt="ZotegoaT">
+                    </a>
+
+                    <a href="games.html" class="game-cover" data-title="Tabulakas">
+                        <img src="https://i.redd.it/nip02vjjae6i1.png" alt="Tabulakas">
+                    </a>
+
+                    <a href="games.html" class="game-cover" data-title="Little Devil">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_720p/codvn7.webp" alt="Little Devil">
+                    </a>
+
+                    <a href="games.html" class="game-cover" data-title="Cubex">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_720p/codvnb.webp" alt="Cubex">
+                    </a>
+
+                </div>
+
+                <!-- Second identical group for seamless scrolling -->
+                <div class="games-group" aria-hidden="true">
+
+                    <a href="games.html" class="game-cover" tabindex="-1">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvdo.webp" alt="">
+                    </a>
+
+                    <a href="games.html" class="game-cover" tabindex="-1">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codvk5.webp" alt="">
+                    </a>
+
+                    <a href="games.html" class="game-cover" tabindex="-1">
+                        <img src="https://kotaku.com/igdb/image/upload/t_cover_big_2x/codvnk.jpg" alt="">
+                    </a>
+
+                    <a href="games.html" class="game-cover" tabindex="-1">
+                        <img src="https://i.redd.it/nip02vjjae6i1.png" alt="">
+                    </a>
+
+                    <a href="games.html" class="game-cover" tabindex="-1">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_720p/codvn7.webp" alt="">
+                    </a>
+
+                    <a href="games.html" class="game-cover" tabindex="-1">
+                        <img src="https://images.igdb.com/igdb/image/upload/t_720p/codvnb.webp" alt="">
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Latest Video -->
     <section id="latest-video">
         <h2>Latest Video</h2>
 
@@ -506,6 +532,7 @@
         </div>
     </section>
 
+    <!-- Latest News -->
     <section id="news">
         <h2>Latest News</h2>
 
@@ -544,6 +571,7 @@
         </div>
     </section>
 
+    <!-- Socials -->
     <section id="socials">
         <h2>My Socials</h2>
 
@@ -588,31 +616,33 @@
         </div>
     </section>
 
-       <footer>
+    <!-- Footer -->
+    <footer>
         <p>© 2026 Skur Dev. All rights reserved.</p>
         <p>Indie Game Developer · Argentina</p>
     </footer>
 
     <!-- About Me Slideshow -->
     <script>
-    const screenshots = document.querySelectorAll(".about-gallery img");
+        const screenshots = document.querySelectorAll(".about-gallery img");
 
-    let currentScreenshot = 0;
+        let currentScreenshot = 0;
 
-    setInterval(() => {
-        let nextScreenshot;
+        setInterval(() => {
+            if (screenshots.length < 2) return;
 
-        do {
-            nextScreenshot = Math.floor(Math.random() * screenshots.length);
-        } while (nextScreenshot === currentScreenshot);
+            let nextScreenshot;
 
-        screenshots[currentScreenshot].classList.remove("active");
-        screenshots[nextScreenshot].classList.add("active");
+            do {
+                nextScreenshot = Math.floor(Math.random() * screenshots.length);
+            } while (nextScreenshot === currentScreenshot);
 
-        currentScreenshot = nextScreenshot;
-    }, 4500);
-</script>
+            screenshots[currentScreenshot].classList.remove("active");
+            screenshots[nextScreenshot].classList.add("active");
+
+            currentScreenshot = nextScreenshot;
+        }, 4500);
+    </script>
 
 </body>
 </html>
-
