@@ -99,12 +99,11 @@
         }
 
         .game img {
-    width: 100%;
-    object-fit: contain;
-    background: #0088cc;
-    border-radius: 12px;
-}
-    
+            width: 100%;
+            object-fit: contain;
+            background: #0088cc;
+            border-radius: 12px;
+        }
 
         .game img.vertical {
             height: 280px;
@@ -168,6 +167,28 @@
             margin-bottom: 10px;
         }
 
+        /* Latest Video */
+        .video-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background: #00aeff;
+            padding: 12px;
+            border-radius: 12px;
+        }
+
+        .video-container iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            display: block;
+            border: none;
+            border-radius: 8px;
+        }
+
+        .video-description {
+            margin-top: 15px;
+            line-height: 1.6;
+        }
+
         footer {
             padding: 30px;
             background: #00aeff;
@@ -207,6 +228,7 @@
     <nav>
         <a href="#about">About Me</a>
         <a href="#games">My Games</a>
+        <a href="#latest-video">Latest Video</a>
         <a href="#news">News</a>
         <a href="#socials">Socials</a>
     </nav>
@@ -279,6 +301,27 @@
                 <a href="https://skur-developer.itch.io/tabulakas-the-roguelike-clicker" target="_blank">Play Now</a>
             </div>
 
+        </div>
+    </section>
+
+    <section id="latest-video">
+        <h2>Latest Video</h2>
+
+        <div class="video-container">
+            <iframe
+                src="https://www.youtube-nocookie.com/embed/29qw2rvKLUY"
+                title="Latest Skur Dev video"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="video-description">
+            <h3>More from Skur Dev</h3>
+            <p>Check out my latest videos, trailers and showcases.</p>
+            <a href="https://www.youtube.com/@skur-developer" target="_blank">Visit my channel</a>
         </div>
     </section>
 
@@ -371,4 +414,3 @@
 
 </body>
 </html>
-
