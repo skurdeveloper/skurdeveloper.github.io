@@ -1,2 +1,2 @@
 # skurdeveloper.github.io
-Official Skur Developer website, independent game development studio from Argentina.
+Official website for Skur Developer, indie game dev from Argentina.
