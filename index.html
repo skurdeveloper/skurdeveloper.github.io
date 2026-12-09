@@ -17,59 +17,65 @@
         body {
             margin: 0;
             font-family: Arial, sans-serif;
-            background: #0B90D6;
+            background: #0088cc;
             color: #111111;
             text-align: center;
         }
 
-        header {
-            width: 100%;
-            max-width: 1100px;
-            margin: 0 auto;
-            padding: 0;
-            background: #FFFFFF;
-            border-bottom: 3px solid #00aeff;
-        }
+     header {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 18px 30px;
+    background: #00aeff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
 
-        header img {
-            display: block;
-            width: 100%;
-            height: auto;
-        }
+.header-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: white;
+    flex-shrink: 0;
+}
 
-        header h1 {
-            font-size: 48px;
-            margin-bottom: 10px;
-            color: #00aeff;
-        }
+.header-brand img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
 
-        header p {
-            color: #111111;
-            margin-bottom: 25px;
-        }
+.header-brand h1 {
+    font-size: 25px;
+    letter-spacing: 1px;
+    margin: 0;
+    color: white;
+}
 
-        nav {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 25px;
-            padding: 15px;
-            background: #00aeff;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+    padding: 10px 0;
+    background: transparent;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 14px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
 
-        nav a:hover {
-            text-decoration: underline;
-        }
-
+nav a:hover {
+    text-decoration: underline;
+}
         section {
             max-width: 1100px;
             margin: 0 auto;
@@ -214,32 +220,37 @@
         }
 
         @media (max-width: 650px) {
-            header h1 {
-                font-size: 36px;
-            }
+          header {
+    flex-direction: column;
+    padding: 18px 15px;
+    gap: 12px;
+}
 
-            section {
-                padding: 40px 20px;
-            }
+.header-brand h1 {
+    font-size: 22px;
+}
 
-            .games-grid,
-            .links-grid,
-            .news-grid {
-                grid-template-columns: 1fr;
-            }
+.header-brand img {
+    width: 40px;
+    height: 40px;
+}
 
-            nav {
-                gap: 15px;
-            }
+nav {
+    justify-content: center;
+    gap: 15px;
+}
         }
     </style>
 </head>
 
 <body>
 
-    <header>
-        <img src="https://img.itch.zone/aW1nLzIyODYwMDA4LmpwZw==/original/Bcfpm7.jpg" alt="Skur Developer Banner">
-    </header>
+   <header>
+
+    <a href="#" class="header-brand">
+        <img src="favicon.png" alt="Skur Dev Logo">
+        <h1>SKUR DEVELOPER</h1>
+    </a>
 
     <nav>
         <a href="#about">About Me</a>
@@ -248,6 +259,8 @@
         <a href="#news">News</a>
         <a href="#socials">Socials</a>
     </nav>
+
+</header>
 
     <section id="about">
         <h2>About Me</h2>
