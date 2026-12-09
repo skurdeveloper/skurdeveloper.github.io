@@ -268,16 +268,22 @@
 }
 
 .news-entry {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    padding: 35px 40px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.news-entry:nth-child(odd) {
     background: #00aeff;
+    color: white;
+}
+
+.news-entry:nth-child(odd) .news-date {
+    color: #eaf8ff;
 }
 
 .news-entry:nth-child(even) {
-    flex-direction: row-reverse;
     background: #ffffff;
+    color: #111111;
 }
 
 .news-image {
