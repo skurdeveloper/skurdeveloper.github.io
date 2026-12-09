@@ -134,7 +134,7 @@ nav a:hover {
     display: block;
 }
 
-/* Fade towards the outside edge */
+/* Blue sections: opaque on the left, transparent on the right */
 
 .game-section:nth-child(odd) .game-image::after {
     content: "";
@@ -142,20 +142,22 @@ nav a:hover {
     inset: 0;
     background: linear-gradient(
         to right,
-        var(--section-color) 0%,
-        transparent 48%
+        transparent 0%,
+        var(--section-color) 100%
     );
     pointer-events: none;
 }
+
+/* White sections: transparent on the left, opaque on the right */
 
 .game-section:nth-child(even) .game-image::after {
     content: "";
     position: absolute;
     inset: 0;
     background: linear-gradient(
-        to left,
+        to right,
         var(--section-color) 0%,
-        transparent 48%
+        transparent 100%
     );
     pointer-events: none;
 }
@@ -171,6 +173,20 @@ nav a:hover {
     padding: 45px 6%;
     text-align: left;
     min-width: 0;
+}
+
+/* Blue sections: align all text and buttons to the right */
+
+.game-section:nth-child(odd) .game-info {
+    align-items: flex-end;
+    text-align: right;
+}
+
+/* White sections: keep everything aligned to the left */
+
+.game-section:nth-child(even) .game-info {
+    align-items: flex-start;
+    text-align: left;
 }
 
 .game-info h2 {
@@ -200,6 +216,18 @@ nav a:hover {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
+}
+
+/* Blue sections: buttons on the right */
+
+.game-section:nth-child(odd) .platform-buttons {
+    justify-content: flex-end;
+}
+
+/* White sections: buttons on the left */
+
+.game-section:nth-child(even) .platform-buttons {
+    justify-content: flex-start;
 }
 
 .platform-button {
@@ -328,8 +356,17 @@ footer {
         );
     }
 
-    .game-info {
+    .game-info,
+    .game-section:nth-child(odd) .game-info,
+    .game-section:nth-child(even) .game-info {
         padding: 25px 25px 35px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .game-section:nth-child(odd) .platform-buttons,
+    .game-section:nth-child(even) .platform-buttons {
+        justify-content: flex-start;
     }
 
     .game-info h2 {
