@@ -14,6 +14,60 @@
             scroll-behavior: smooth;
         }
 
+        
+/* About Me */
+.about-container {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    text-align: left;
+}
+
+.about-text h2 {
+    margin-top: 0;
+}
+
+.about-text p {
+    line-height: 1.7;
+}
+
+.about-gallery {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    overflow: hidden;
+    border-radius: 14px;
+    background: #0088cc;
+}
+
+.about-gallery img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+.about-gallery img.active {
+    opacity: 1;
+}
+
+@media (max-width: 650px) {
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-gallery {
+        aspect-ratio: 5 / 4;
+    }
+}
+
+
         body {
             margin: 0;
             font-family: Arial, sans-serif;
@@ -273,15 +327,34 @@
         </nav>
     </header>
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            I'm an indie game developer from Rosario, Argentina,
-            with an aim to create unique and memorable video games
-            with original features, aswell as fun gameplay and
-            distinct and colorful artstyles.
-        </p>
-    </section>
+   
+<section id="about">
+
+    <div class="about-container">
+
+        <div class="about-text">
+            <h2>About Me</h2>
+
+            <p>
+                I'm an indie game developer from Rosario, Argentina,
+                with an aim to create unique and memorable video games
+                with original features, aswell as fun gameplay and
+                distinct and colorful artstyles.
+            </p>
+        </div>
+
+        <div class="about-gallery">
+            <img src="screenshots/SCREENSHOT1.png" class="active" alt="Skur Dev game screenshot">
+            <img src="screenshots/SCREENSHOT2.png" alt="Skur Dev game screenshot">
+            <img src="screenshots/SCREENSHOT3.png" alt="Skur Dev game screenshot">
+            <img src="screenshots/SCREENSHOT4.png" alt="Skur Dev game screenshot">
+            <img src="screenshots/SCREENSHOT5.png" alt="Skur Dev game screenshot">
+            <img src="screenshots/SCREENSHOT6.png" alt="Skur Dev game screenshot">
+        </div>
+
+    </div>
+
+</section>
 
     <section id="games">
         <h2>My Games</h2>
@@ -446,10 +519,25 @@
         </div>
     </section>
 
-    <footer>
+       <footer>
         <p>© 2026 Skur Dev. All rights reserved.</p>
         <p>Indie Game Developer · Argentina</p>
     </footer>
+
+    <!-- About Me Slideshow -->
+    <script>
+        const screenshots = document.querySelectorAll(".about-gallery img");
+
+        let currentScreenshot = 0;
+
+        setInterval(() => {
+            screenshots[currentScreenshot].classList.remove("active");
+
+            currentScreenshot = (currentScreenshot + 1) % screenshots.length;
+
+            screenshots[currentScreenshot].classList.add("active");
+        }, 4500);
+    </script>
 
 </body>
 </html>
