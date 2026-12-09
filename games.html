@@ -2,12 +2,31 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="google-site-verification" content="cIrmZWEmJrZWKXvwOl7v9mDLssUD6g8rU7mR3V4tCc8" />
-<title>My Games</title>
-<link rel="icon" type="image/png" href="favicon.png">
-<meta name="description" content="Explore all games created by Skur Developer.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="google-site-verification" content="cIrmZWEmJrZWKXvwOl7v9mDLssUD6g8rU7mR3V4tCc8" />
+
+    <title>My Games | Skur Developer - Indie Games from Argentina</title>
+    <meta name="description" content="Explore the games created by Skur Developer, an independent game developer from Argentina. Discover platformers, roguelikes, adventures and more.">
+    <link rel="canonical" href="https://skurdeveloper.github.io/games.html">
+
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Skur Developer">
+    <meta name="theme-color" content="#00aeff">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="My Games | Skur Developer">
+    <meta property="og:description" content="Explore the games created by Skur Developer, an independent game developer from Argentina.">
+    <meta property="og:url" content="https://skurdeveloper.github.io/games.html">
+    <meta property="og:image" content="https://skurdeveloper.github.io/favicon.png">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="My Games | Skur Developer">
+    <meta name="twitter:description" content="Explore the games created by Skur Developer, an independent game developer from Argentina.">
+    <meta name="twitter:image" content="https://skurdeveloper.github.io/favicon.png">
+
+    <link rel="icon" type="image/png" href="favicon.png">
 
 <style>
 * {
@@ -164,6 +183,7 @@ nav a:hover {
     );
     pointer-events: none;
 }
+
 /* Game information */
 
 .game-info {
@@ -191,7 +211,7 @@ nav a:hover {
     text-align: left;
 }
 
-.game-info h2 {
+.game-info h3 {
     color: var(--title-color);
     font-size: 30px;
     margin: 0 0 7px;
@@ -371,7 +391,7 @@ footer {
         justify-content: flex-start;
     }
 
-    .game-info h2 {
+    .game-info h3 {
         font-size: 25px;
     }
 
@@ -401,9 +421,9 @@ footer {
         <h1>SKUR DEVELOPER</h1>
     </a>
 
-    <nav>
+    <nav aria-label="Main navigation">
         <a href="index.html">About Me</a>
-        <a href="games.html">My Games</a>
+        <a href="games.html" aria-current="page">My Games</a>
         <a href="index.html">News</a>
         <a href="index.html">Socials</a>
     </nav>
@@ -415,22 +435,23 @@ footer {
     <h2>My Games</h2>
 </div>
 
+
 <main>
 
 <!-- 1. TABULAKAS -->
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssTab.png" alt="Tabulakas gameplay">
+        <img src="screenshots/ssTab.png" alt="Tabulakas: The Roguelike Clicker gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Tabulakas: The Roguelike Clicker</h2>
-        <div class="game-genres">Strategy · Roguelike · Deckbuilderr</div>
+        <h3>Tabulakas: The Roguelike Clicker</h3>
+        <div class="game-genres">Strategy · Roguelike · Deckbuilder</div>
         <p class="game-description">
-           A roguelike clicker game inspired by popular board games and 
-            video games, combining clicker mechanics with strategy and 
-            deckbuilding. Players must beat each round by clicking and 
+            A roguelike clicker game inspired by popular board games and
+            video games, combining clicker mechanics with strategy and
+            deckbuilding. Players must beat each round by clicking and
             use the money they earn to build and improve their loadouts.
         </p>
 
@@ -438,10 +459,8 @@ footer {
             <a class="platform-button" href="https://skur-developer.itch.io/tabulakas-the-roguelike-clicker" target="_blank" rel="noopener noreferrer">
                 <span class="platform-mark">i</span> itch.io
             </a>
-            <!-- TODO: Replace Game Jolt link -->
-            <a class="platform-button" href="https://gamejolt.com/games/tabulakas-the-roguelike-clicker/1126802" onclick="return false;">GJ · Game Jolt</a>
-            <!-- TODO: Replace IGDB link -->
-            <a class="platform-button" href="https://www.igdb.com/games/tabulakas-the-roguelike-clicker" onclick="return false;">IGDB</a>
+            <a class="platform-button" href="https://gamejolt.com/games/tabulakas-the-roguelike-clicker/1126802" target="_blank" rel="noopener noreferrer">GJ · Game Jolt</a>
+            <a class="platform-button" href="https://www.igdb.com/games/tabulakas-the-roguelike-clicker" target="_blank" rel="noopener noreferrer">IGDB</a>
         </div>
     </div>
 </section>
@@ -450,17 +469,17 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssGhost.png" alt="Ghost The 7 Kingdoms gameplay">
+        <img src="screenshots/ssGhost.png" alt="Ghost: The 7 Kingdoms gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Ghost: The 7 Kingdoms</h2>
+        <h3>Ghost: The 7 Kingdoms</h3>
         <div class="game-genres">Platformer · Adventure · RPG</div>
         <p class="game-description">
             Ghost: The 7 Kingdoms is set in a world divided into seven kingdoms
-            as tensions rise and stability begins to break apart. You play as 
+            as tensions rise and stability begins to break apart. You play as
             Kiro, a ghost traveling through the kingdoms aiming to collect the
-            seven gems to save the world from the evil force that's tearing 
+            seven gems to save the world from the evil force that's tearing
             it apart.
         </p>
 
@@ -468,10 +487,8 @@ footer {
             <a class="platform-button" href="https://skur-developer.itch.io/ghost-t7k" target="_blank" rel="noopener noreferrer">
                 <span class="platform-mark">i</span> itch.io
             </a>
-            <!-- TODO: Replace Game Jolt link -->
-            <a class="platform-button" href="https://gamejolt.com/games/ghost-t7k/970818" onclick="return false;">GJ · Game Jolt</a>
-            <!-- TODO: Replace IGDB link -->
-            <a class="platform-button" href="https://www.igdb.com/games/ghost-the-7-kingdoms" onclick="return false;">IGDB</a>
+            <a class="platform-button" href="https://gamejolt.com/games/ghost-t7k/970818" target="_blank" rel="noopener noreferrer">GJ · Game Jolt</a>
+            <a class="platform-button" href="https://www.igdb.com/games/ghost-the-7-kingdoms" target="_blank" rel="noopener noreferrer">IGDB</a>
         </div>
     </div>
 </section>
@@ -480,17 +497,17 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssPap.png" alt="Papadones gameplay">
+        <img src="screenshots/ssPap.png" alt="Papadones 2D soccer gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Papadones</h2>
+        <h3>Papadones</h3>
         <div class="game-genres">Sports · Football · Arcade</div>
         <p class="game-description">
-          Papadones is a fast-paced 2D soccer game featuring big-headed 
-            characters, quick and intense matches, and a wide variety of 
-            teams. Inspired by classic online soccer games like dVadi, 
-            it offers a chaotic and fun experience where you can compete 
+            Papadones is a fast-paced 2D soccer game featuring big-headed
+            characters, quick and intense matches, and a wide variety of
+            teams. Inspired by classic online soccer games like dVadi,
+            it offers a chaotic and fun experience where you can compete
             against your friends or take on the computer.
         </p>
 
@@ -498,10 +515,8 @@ footer {
             <a class="platform-button" href="https://skur-developer.itch.io/papadones" target="_blank" rel="noopener noreferrer">
                 <span class="platform-mark">i</span> itch.io
             </a>
-            <!-- TODO: Replace Game Jolt link -->
-            <a class="platform-button" href="https://gamejolt.com/games/papadones/1126821" onclick="return false;">GJ · Game Jolt</a>
-            <!-- TODO: Replace IGDB link -->
-            <a class="platform-button" href="https://www.igdb.com/games/papadones" onclick="return false;">IGDB</a>
+            <a class="platform-button" href="https://gamejolt.com/games/papadones/1126821" target="_blank" rel="noopener noreferrer">GJ · Game Jolt</a>
+            <a class="platform-button" href="https://www.igdb.com/games/papadones" target="_blank" rel="noopener noreferrer">IGDB</a>
         </div>
     </div>
 </section>
@@ -510,28 +525,26 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssZto.png" alt="ZotegoaT gameplay">
+        <img src="screenshots/ssZto.png" alt="ZotegoaT gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>ZotegoaT</h2>
+        <h3>ZotegoaT</h3>
         <div class="game-genres">Metroidvania · Adventure · Platformer</div>
         <p class="game-description">
-            Zotegoat is a 2D action-adventure platformer and a parody of Hollow 
-            Knight. Set in a ruined kingdom inhabited by insects, players 
-            explore caves, cities, and encounter diverse enemies. Featuring 
-            a rough and hand-drawn artstyle, the game offers a new adventure 
-            in the world of Hollow Knightth.
+            ZotegoaT is a 2D action-adventure platformer and a parody of Hollow
+            Knight. Set in a ruined kingdom inhabited by insects, players
+            explore caves, cities, and encounter diverse enemies. Featuring
+            a rough and hand-drawn art style, the game offers a new adventure
+            in the world of Hollow Knight.
         </p>
 
         <div class="platform-buttons">
             <a class="platform-button" href="https://skur-developer.itch.io/zotegoat" target="_blank" rel="noopener noreferrer">
                 <span class="platform-mark">i</span> itch.io
             </a>
-            <!-- TODO: Replace Game Jolt link -->
-            <a class="platform-button" href="https://gamejolt.com/games/zotegoat/1126859" onclick="return false;">GJ · Game Jolt</a>
-            <!-- TODO: Replace IGDB link -->
-            <a class="platform-button" href="https://www.igdb.com/games/zotegoat" onclick="return false;">IGDB</a>
+            <a class="platform-button" href="https://gamejolt.com/games/zotegoat/1126859" target="_blank" rel="noopener noreferrer">GJ · Game Jolt</a>
+            <a class="platform-button" href="https://www.igdb.com/games/zotegoat" target="_blank" rel="noopener noreferrer">IGDB</a>
         </div>
     </div>
 </section>
@@ -540,27 +553,25 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssTri.png" alt="Trifecta Adventures gameplay">
+        <img src="screenshots/ssTri.png" alt="Trifecta Adventures gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Trifecta Adventures</h2>
+        <h3>Trifecta Adventures</h3>
         <div class="game-genres">Platformer · Co-op · Puzzle</div>
         <p class="game-description">
-            Trifecta Adventures is a cooperative platformer inspired 
-            by Fireboy and Watergirl. Two best friends enter an ancient 
-            temple hoping to merge their minds into one body, but a 
-            failed ritual leaves them controlling three separate bodies. 
+            Trifecta Adventures is a cooperative platformer inspired
+            by Fireboy and Watergirl. Two best friends enter an ancient
+            temple hoping to merge their minds into one body, but a
+            failed ritual leaves them controlling three separate bodies.
         </p>
 
         <div class="platform-buttons">
             <a class="platform-button" href="https://skur-developer.itch.io/trifecta-adventures" target="_blank" rel="noopener noreferrer">
                 <span class="platform-mark">i</span> itch.io
             </a>
-            <!-- TODO: Replace Game Jolt link -->
-            <a class="platform-button" href="https://gamejolt.com/games/trifecta-adventures/1126816" onclick="return false;">GJ · Game Jolt</a>
-            <!-- TODO: Replace IGDB link -->
-            <a class="platform-button" href="https://www.igdb.com/games/trifecta-adventures" onclick="return false;">IGDB</a>
+            <a class="platform-button" href="https://gamejolt.com/games/trifecta-adventures/1126816" target="_blank" rel="noopener noreferrer">GJ · Game Jolt</a>
+            <a class="platform-button" href="https://www.igdb.com/games/trifecta-adventures" target="_blank" rel="noopener noreferrer">IGDB</a>
         </div>
     </div>
 </section>
@@ -569,16 +580,16 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssLD.png" alt="Little Devil Jump Collector gameplay">
+        <img src="screenshots/ssLD.png" alt="Little Devil: Jump Collector gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Little Devil: Jump Collector</h2>
+        <h3>Little Devil: Jump Collector</h3>
         <div class="game-genres">Platformer · Retro · Side Scroller</div>
         <p class="game-description">
-            Little Devil: Jump Collector is a retro-styled 2D platformer 
-            where players take control of a cute little devil. Collect coins 
-            to fill in your jumps and use them to jump mid-air while going 
+            Little Devil: Jump Collector is a retro-styled 2D platformer
+            where players take control of a cute little devil. Collect coins
+            to fill in your jumps and use them to jump mid-air while going
             through challenging levels inspired by classic SNES games.
         </p>
 
@@ -586,10 +597,8 @@ footer {
             <a class="platform-button" href="https://skur-developer.itch.io/little-devil-jump-collector" target="_blank" rel="noopener noreferrer">
                 <span class="platform-mark">i</span> itch.io
             </a>
-            <!-- TODO: Replace Game Jolt link -->
-            <a class="platform-button" href="https://gamejolt.com/games/little-devil-jump-collector/1126841" onclick="return false;">GJ · Game Jolt</a>
-            <!-- TODO: Replace IGDB link -->
-            <a class="platform-button" href="https://www.igdb.com/games/little-devil-jump-collector" onclick="return false;">IGDB</a>
+            <a class="platform-button" href="https://gamejolt.com/games/little-devil-jump-collector/1126841" target="_blank" rel="noopener noreferrer">GJ · Game Jolt</a>
+            <a class="platform-button" href="https://www.igdb.com/games/little-devil-jump-collector" target="_blank" rel="noopener noreferrer">IGDB</a>
         </div>
     </div>
 </section>
@@ -598,16 +607,16 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssCube.png" alt="CubeX gameplay">
+        <img src="screenshots/ssCube.png" alt="CubeX arcade platformer gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>CubeX</h2>
+        <h3>CubeX</h3>
         <div class="game-genres">Arcade · Platformer · Retro</div>
         <p class="game-description">
-           CubeX is a simple arcade platformer inspired by the classic Mario 
-            Bros. and the original Cubix. Players must dodge enemies, navigate 
-            the screen, and use side-to-side teleportation to survive in an 
+            CubeX is a simple arcade platformer inspired by the classic Mario
+            Bros. and the original Cubix. Players must dodge enemies, navigate
+            the screen, and use side-to-side teleportation to survive in an
             endless arcade challenge.
         </p>
 
@@ -615,10 +624,8 @@ footer {
             <a class="platform-button" href="https://skur-developer.itch.io/cubex" target="_blank" rel="noopener noreferrer">
                 <span class="platform-mark">i</span> itch.io
             </a>
-            <!-- TODO: Replace Game Jolt link -->
-            <a class="platform-button" href="https://gamejolt.com/games/cubex/1126854" onclick="return false;">GJ · Game Jolt</a>
-            <!-- TODO: Replace IGDB link -->
-            <a class="platform-button" href="https://www.igdb.com/games/cubex--1" onclick="return false;">IGDB</a>
+            <a class="platform-button" href="https://gamejolt.com/games/cubex/1126854" target="_blank" rel="noopener noreferrer">GJ · Game Jolt</a>
+            <a class="platform-button" href="https://www.igdb.com/games/cubex--1" target="_blank" rel="noopener noreferrer">IGDB</a>
         </div>
     </div>
 </section>
@@ -627,17 +634,17 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssGMob.png" alt="Ghost The 7 Kingdoms Mobile gameplay">
+        <img src="screenshots/ssGMob.png" alt="Ghost: The 7 Kingdoms Mobile gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Ghost: The 7 Kingdoms Mobile</h2>
+        <h3>Ghost: The 7 Kingdoms Mobile</h3>
         <div class="game-genres">Platformer · Adventure · Mobile</div>
         <p class="game-description">
             Ghost: The 7 Kingdoms is set in a world divided into seven kingdoms
-            as tensions rise and stability begins to break apart. You play as 
+            as tensions rise and stability begins to break apart. You play as
             Kiro, a ghost traveling through the kingdoms aiming to collect the
-            seven gems to save the world from the evil force that's tearing 
+            seven gems to save the world from the evil force that's tearing
             it apart.
         </p>
 
@@ -645,8 +652,7 @@ footer {
             <a class="platform-button" href="https://skur-developer.itch.io/ghost-the-7-kingdoms-mobile" target="_blank" rel="noopener noreferrer">
                 <span class="platform-mark">i</span> itch.io
             </a>
-            <!-- TODO: Replace IGDB link -->
-            <a class="platform-button" href="https://www.igdb.com/games/ghost-the-7-kingdoms-mobile" onclick="return false;">IGDB</a>
+            <a class="platform-button" href="https://www.igdb.com/games/ghost-the-7-kingdoms-mobile" target="_blank" rel="noopener noreferrer">IGDB</a>
         </div>
     </div>
 </section>
@@ -655,17 +661,17 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssSneak.png" alt="Sneak Play gameplay">
+        <img src="screenshots/ssSneak.png" alt="Sneak Play clicker game screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Sneak Play</h2>
+        <h3>Sneak Play</h3>
         <div class="game-genres">Clicker · Idle · Prototype</div>
         <p class="game-description">
-           Sneak Play is a minimalistic clicker game built around a simple 
-            idea: keep playing while your device looks like it's turned off. 
-            With a completely black screen, the game is designed to resemble 
-            an inactive device while you click, collect coins, and 
+            Sneak Play is a minimalistic clicker game built around a simple
+            idea: keep playing while your device looks like it's turned off.
+            With a completely black screen, the game is designed to resemble
+            an inactive device while you click, collect coins, and
             purchase upgrades.
         </p>
 
@@ -681,17 +687,17 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssOrig.png" alt="Ghost Origins gameplay">
+        <img src="screenshots/ssOrig.png" alt="Ghost: Origins gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Ghost: Origins</h2>
+        <h3>Ghost: Origins</h3>
         <div class="game-genres">Platformer · Adventure · Prototype</div>
         <p class="game-description">
-            Ghost: Origins is an early version of Ghost: The 7 Kingdoms, featuring 
-            the first two kingdoms and an exclusive Mini-Game Island filled 
-            with additional activities and secrets. Follow Kiro's original 
-            adventure as he begins his journey to stop King Nark's mind 
+            Ghost: Origins is an early version of Ghost: The 7 Kingdoms, featuring
+            the first two kingdoms and an exclusive Mini-Game Island filled
+            with additional activities and secrets. Follow Kiro's original
+            adventure as he begins his journey to stop King Nark's mind
             control and discover the origins of the Ghost universe.
         </p>
 
@@ -708,17 +714,17 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssOLM.png" alt="Ghost Origins Level Maker gameplay">
+        <img src="screenshots/ssOLM.png" alt="Ghost: Origins Level Maker gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Ghost: Origins Level Maker</h2>
+        <h3>Ghost: Origins Level Maker</h3>
         <div class="game-genres">Platformer · Level Editor · Prototype</div>
         <p class="game-description">
-          Ghost: Origins Level Maker is a level creation tool developed as the 
-            second game in the Ghost series. It introduced the minimalist visual 
-            style that would later become a defining characteristic of the series, 
-            along with objects and elements that were eventually reused in 
+            Ghost: Origins Level Maker is a level creation tool developed as the
+            second game in the Ghost series. It introduced the minimalist visual
+            style that would later become a defining characteristic of the series,
+            along with objects and elements that were eventually reused in
             the final game.
         </p>
 
@@ -734,17 +740,17 @@ footer {
 
 <section class="game-section">
     <div class="game-image">
-        <img src="screenshots/ssLegacy.png" alt="Ghost Legacy Build gameplay">
+        <img src="screenshots/ssLegacy.png" alt="Ghost: Legacy Build gameplay screenshot">
     </div>
 
     <div class="game-info">
-        <h2>Ghost: Legacy Build</h2>
+        <h3>Ghost: Legacy Build</h3>
         <div class="game-genres">Platformer · Level Editor · Prototype</div>
         <p class="game-description">
-           Ghost: Legacy Build is an early experimental prototype of the Ghost 
-            series, featuring the basic mechanics and initial concepts that would 
-            later be developed into Ghost: The 7 Kingdoms. With a rough visual 
-            presentation and limited gameplay systems, it preserves the 
+            Ghost: Legacy Build is an early experimental prototype of the Ghost
+            series, featuring the basic mechanics and initial concepts that would
+            later be developed into Ghost: The 7 Kingdoms. With a rough visual
+            presentation and limited gameplay systems, it preserves the
             earliest playable version of the project.
         </p>
 
@@ -760,11 +766,11 @@ footer {
 
 <section class="game-section final-game">
     <div class="game-image">
-        <img src="screenshots/ssTab67.png" alt="Tabulakas II preview">
+        <img src="screenshots/ssTab67.png" alt="Tabulakas II: RogueClicker preview">
     </div>
 
     <div class="game-info">
-        <h2>Tabulakas II: RogueClicker</h2>
+        <h3>Tabulakas II: RogueClicker</h3>
         <div class="game-genres">Roguelike · Deckbuilder · Strategy</div>
         <p class="game-description">
             The next chapter of the Roguelike Clicker.
@@ -778,6 +784,7 @@ footer {
 </section>
 
 </main>
+
 
 <!-- Footer -->
 
