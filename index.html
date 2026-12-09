@@ -13,7 +13,30 @@
             box-sizing: border-box;
             scroll-behavior: smooth;
         }
+.about-gallery img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+    transform: scale(1.12) translateX(0);
+}
 
+.about-gallery img.active {
+    opacity: 1;
+    animation: slow-pan 9s ease-in-out forwards;
+}
+
+@keyframes slow-pan {
+    0% {
+        transform: scale(1.12) translateX(-2%);
+    }
+    100% {
+        transform: scale(1.12) translateX(2%);
+    }
+}
         
 /* About Me */
 .about-container {
@@ -344,7 +367,7 @@
         </div>
 
         <div class="about-gallery">
-            <img src="screenshots/SCREENSHOT1.png" class="active" alt="Skur Dev game screenshot">
+            <img src="screenshots/SCREENSHOT7.png" class="active" alt="Skur Dev game screenshot">
             <img src="screenshots/SCREENSHOT2.png" alt="Skur Dev game screenshot">
             <img src="screenshots/SCREENSHOT3.png" alt="Skur Dev game screenshot">
             <img src="screenshots/SCREENSHOT4.png" alt="Skur Dev game screenshot">
@@ -526,18 +549,23 @@
 
     <!-- About Me Slideshow -->
     <script>
-        const screenshots = document.querySelectorAll(".about-gallery img");
+    const screenshots = document.querySelectorAll(".about-gallery img");
 
-        let currentScreenshot = 0;
+    let currentScreenshot = 0;
 
-        setInterval(() => {
-            screenshots[currentScreenshot].classList.remove("active");
+    setInterval(() => {
+        let nextScreenshot;
 
-            currentScreenshot = (currentScreenshot + 1) % screenshots.length;
+        do {
+            nextScreenshot = Math.floor(Math.random() * screenshots.length);
+        } while (nextScreenshot === currentScreenshot);
 
-            screenshots[currentScreenshot].classList.add("active");
-        }, 4500);
-    </script>
+        screenshots[currentScreenshot].classList.remove("active");
+        screenshots[nextScreenshot].classList.add("active");
+
+        currentScreenshot = nextScreenshot;
+    }, 4500);
+</script>
 
 </body>
 </html>
