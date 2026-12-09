@@ -342,43 +342,66 @@
 }
 
         /* Socials */
-        .links-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-        }
+       
+/* Socials */
 
-        .link {
-            background: #00aeff;
-            padding: 18px;
-            border-radius: 12px;
-            color: white;
-        }
+.socials-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+    max-width: 900px;
+    margin: 0 auto;
+}
 
-        .link h3 {
-            color: white;
-            margin-bottom: 8px;
-        }
+.social-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    min-width: 0;
+    padding: 16px 8px;
+    background: #00aeff;
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    transition: transform 0.25s ease, background 0.25s ease;
+}
 
-        .link p {
-            color: white;
-            line-height: 1.5;
-        }
+.social-item:hover {
+    transform: translateY(-5px);
+    background: #0088cc;
+}
 
-        .link a {
-            display: inline-block;
-            background: #FFFFFF;
-            color: #0088cc;
-            padding: 10px 16px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 5px;
-        }
+.social-item img {
+    width: 32px;
+    height: 32px;
+    object-fit: contain;
+}
 
-        .link a:hover {
-            background: #e5f7ff;
-        }
+.social-item span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.social-item small {
+    font-size: 10px;
+    color: #eaf8ff;
+    text-align: center;
+}
+
+@media (max-width: 650px) {
+    .socials-grid {
+        display: flex;
+        overflow-x: auto;
+        padding: 10px 2px;
+        gap: 12px;
+    }
+
+    .social-item {
+        flex: 0 0 105px;
+    }
+}
 
         /* Footer */
         footer {
@@ -644,49 +667,52 @@
 
 
     <!-- Socials -->
-    <section id="socials">
-        <h2>My Socials</h2>
+  
+<!-- Socials -->
+<section id="socials">
+    <h2>My Socials</h2>
 
-        <div class="links-grid">
+    <div class="socials-grid">
 
-            <div class="link">
-                <h3>Linktree</h3>
-                <p>Check out all of my links here.</p>
-                <a href="https://linktr.ee/skurdev" target="_blank">Visit</a>
-            </div>
+        <a class="social-item" href="https://linktr.ee/skurdev" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/linktree/FFFFFF" alt="Linktree">
+            <span>Linktree</span>
+            <small>All my links</small>
+        </a>
 
-            <div class="link">
-                <h3>itch.io</h3>
-                <p>Play my games here.</p>
-                <a href="https://skur-developer.itch.io" target="_blank">Visit</a>
-            </div>
+        <a class="social-item" href="https://skur-developer.itch.io" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/itchdotio/FFFFFF" alt="itch.io">
+            <span>itch.io</span>
+            <small>Play my games</small>
+        </a>
 
-            <div class="link">
-                <h3>YouTube</h3>
-                <p>Watch gameplay, trailers, updates and videos.</p>
-                <a href="https://www.youtube.com/@skur-developer" target="_blank">Visit</a>
-            </div>
+        <a class="social-item" href="https://www.youtube.com/@skur-developer" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/youtube/FFFFFF" alt="YouTube">
+            <span>YouTube</span>
+            <small>Videos & trailers</small>
+        </a>
 
-            <div class="link">
-                <h3>Subreddit</h3>
-                <p>Connect with the community and check out official updates.</p>
-                <a href="https://www.reddit.com/r/ghostthe7kingdoms/" target="_blank">Visit</a>
-            </div>
+        <a class="social-item" href="https://www.reddit.com/r/ghostthe7kingdoms/" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/reddit/FFFFFF" alt="Reddit">
+            <span>Subreddit</span>
+            <small>Join the community</small>
+        </a>
 
-            <div class="link">
-                <h3>Discord</h3>
-                <p>Join the official server and get updates.</p>
-                <a href="https://discord.gg/JkbygxyQ7K" target="_blank">Visit</a>
-            </div>
+        <a class="social-item" href="https://discord.gg/JkbygxyQ7K" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/discord/FFFFFF" alt="Discord">
+            <span>Discord</span>
+            <small>Official server</small>
+        </a>
 
-            <div class="link">
-                <h3>Bandcamp</h3>
-                <p>Listen to and download my music.</p>
-                <a href="https://skurdeveloper.bandcamp.com" target="_blank">Visit</a>
-            </div>
+        <a class="social-item" href="https://skurdeveloper.bandcamp.com" target="_blank" rel="noopener noreferrer">
+            <img src="https://cdn.simpleicons.org/bandcamp/FFFFFF" alt="Bandcamp">
+            <span>Bandcamp</span>
+            <small>My music</small>
+        </a>
 
-        </div>
-    </section>
+    </div>
+</section>
+
 
     <!-- Footer -->
     <footer>
