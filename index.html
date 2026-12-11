@@ -60,6 +60,54 @@
             text-align: center;
         }
 
+        /* Tabulakas II Private Beta Banner */
+.beta-banner {
+    width: 100%;
+    padding: 12px 25px;
+    background: #006da8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.beta-banner p {
+    margin: 0;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.beta-banner a {
+    display: inline-block;
+    padding: 10px 18px;
+    background: white;
+    color: #0088cc;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    transition: background 0.25s ease, transform 0.25s ease;
+}
+
+.beta-banner a:hover {
+    background: #e5f7ff;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 650px) {
+    .beta-banner {
+        gap: 9px;
+        padding: 14px 12px;
+    }
+
+    .beta-banner p {
+        font-size: 12px;
+    }
+}
+
         /* Header */
         header {
             width: 100%;
@@ -537,6 +585,17 @@
 </head>
 
 <body>
+
+    <!-- Tabulakas II Private Beta Banner -->
+    <div class="beta-banner">
+        <p>TABULAKAS II: ROGUECLICKER — PRIVATE BETA</p>
+
+        <a href="https://skurdeveloper.github.io/tabulakas-ii/"
+           target="_blank"
+           rel="noopener noreferrer">
+            PLAY NOW →
+        </a>
+    </div>
 
     <header>
         <a href="#" class="header-brand">
