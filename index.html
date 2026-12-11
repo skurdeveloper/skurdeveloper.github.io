@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -297,206 +298,195 @@
         }
 
         /* News */
+        .news-list {
+            display: flex;
+            flex-direction: column;
+            gap: 0;
+        }
 
-/* News */
+        .news-entry {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            padding: 35px 40px;
+            border-radius: 12px;
+            overflow: hidden;
+        }
 
-.news-list {
-    display: flex;
-    flex-direction: column;
-    gap: 0;
-}
+        .news-entry:nth-child(odd) {
+            background: #00aeff;
+            color: white;
+        }
 
-.news-entry {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-    padding: 35px 40px;
-    border-radius: 12px;
-    overflow: hidden;
-}
+        .news-entry:nth-child(even) {
+            flex-direction: row-reverse;
+            background: #ffffff;
+            color: #111111;
+        }
 
-.news-entry:nth-child(odd) {
-    background: #00aeff;
-    color: white;
-}
+        .news-image {
+            width: 300px;
+            aspect-ratio: 4 / 3;
+            flex-shrink: 0;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
 
-.news-entry:nth-child(even) {
-    flex-direction: row-reverse;
-    background: #ffffff;
-    color: #111111;
-}
+        .news-content {
+            flex: 1;
+            text-align: left;
+        }
 
-.news-image {
-    width: 300px;
-    aspect-ratio: 4 / 3;
-    flex-shrink: 0;
-    object-fit: cover;
-    border-radius: 10px;
-    display: block;
-}
+        .news-date {
+            color: #333333;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
 
-.news-content {
-    flex: 1;
-    text-align: left;
-}
+        .news-entry:nth-child(odd) .news-date {
+            color: #eaf8ff;
+        }
 
-.news-date {
-    color: #333333;
-    font-size: 14px;
-    font-weight: bold;
-    margin-bottom: 10px;
-}
+        .news-content h3 {
+            margin: 0 0 10px;
+        }
 
-.news-entry:nth-child(odd) .news-date {
-    color: #eaf8ff;
-}
+        .news-content p {
+            margin: 0;
+            line-height: 1.6;
+        }
 
-.news-content h3 {
-    margin: 0 0 10px;
-}
+        /* News - Mobile */
+        @media (max-width: 650px) {
+            .news-entry,
+            .news-entry:nth-child(even) {
+                flex-direction: column;
+                align-items: stretch;
+                gap: 18px;
+                padding: 25px 20px;
+            }
 
-.news-content p {
-    margin: 0;
-    line-height: 1.6;
-}
-
-/* News - Mobile */
-
-@media (max-width: 650px) {
-    .news-entry,
-    .news-entry:nth-child(even) {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 18px;
-        padding: 25px 20px;
-    }
-
-    .news-image {
-        width: 100%;
-    }
-}
+            .news-image {
+                width: 100%;
+            }
+        }
 
         /* Socials */
+        .socials-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: 16px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
 
-/* Socials */
+        .social-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+            min-width: 0;
+            padding: 16px 8px;
+            background: #00aeff;
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
 
-.socials-grid {
-    display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 16px;
-    max-width: 900px;
-    margin: 0 auto;
-}
+        .social-item:hover {
+            transform: translateY(-5px);
+            background: #0088cc;
+        }
 
-.social-item {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 7px;
-    min-width: 0;
-    padding: 16px 8px;
-    background: #00aeff;
-    border-radius: 12px;
-    color: white;
-    text-decoration: none;
-    transition: transform 0.25s ease, background 0.25s ease;
-}
+        .social-item img {
+            width: 32px;
+            height: 32px;
+            object-fit: contain;
+        }
 
-.social-item:hover {
-    transform: translateY(-5px);
-    background: #0088cc;
-}
+        .social-item span {
+            font-size: 14px;
+            font-weight: bold;
+        }
 
-.social-item img {
-    width: 32px;
-    height: 32px;
-    object-fit: contain;
-}
+        .social-item small {
+            font-size: 10px;
+            color: #eaf8ff;
+            text-align: center;
+        }
 
-.social-item span {
-    font-size: 14px;
-    font-weight: bold;
-}
+        @media (max-width: 650px) {
+            .socials-grid {
+                display: flex;
+                overflow-x: auto;
+                padding: 10px 2px;
+                gap: 12px;
+            }
 
-.social-item small {
-    font-size: 10px;
-    color: #eaf8ff;
-    text-align: center;
-}
-
-@media (max-width: 650px) {
-    .socials-grid {
-        display: flex;
-        overflow-x: auto;
-        padding: 10px 2px;
-        gap: 12px;
-    }
-
-    .social-item {
-        flex: 0 0 105px;
-    }
-}
+            .social-item {
+                flex: 0 0 105px;
+            }
+        }
 
         /* Footer */
+        footer {
+            width: 100%;
+            padding: 25px 40px;
+            background: #00aeff;
+            color: white;
+        }
 
-/* Footer */
+        .footer-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
 
-footer {
-    width: 100%;
-    padding: 25px 40px;
-    background: #00aeff;
-    color: white;
-}
+        .footer-info {
+            text-align: left;
+        }
 
-.footer-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
+        .footer-info p {
+            margin: 0 0 5px;
+            font-weight: bold;
+        }
 
-.footer-info {
-    text-align: left;
-}
+        .footer-info small {
+            font-size: 12px;
+            color: #eaf8ff;
+        }
 
-.footer-info p {
-    margin: 0 0 5px;
-    font-weight: bold;
-}
+        .footer-button {
+            display: inline-block;
+            background: white;
+            color: #0088cc;
+            padding: 11px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: background 0.25s ease, transform 0.25s ease;
+        }
 
-.footer-info small {
-    font-size: 12px;
-    color: #eaf8ff;
-}
+        .footer-button:hover {
+            background: #e5f7ff;
+            transform: translateY(-3px);
+        }
 
-.footer-button {
-    display: inline-block;
-    background: white;
-    color: #0088cc;
-    padding: 11px 20px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-weight: bold;
-    transition: background 0.25s ease, transform 0.25s ease;
-}
+        @media (max-width: 650px) {
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
 
-.footer-button:hover {
-    background: #e5f7ff;
-    transform: translateY(-3px);
-}
-
-@media (max-width: 650px) {
-    .footer-content {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .footer-info {
-        text-align: center;
-    }
-}
-
+            .footer-info {
+                text-align: center;
+            }
+        }
 
         /* Mobile */
         @media (max-width: 650px) {
@@ -620,6 +610,10 @@ footer {
                         <img src="https://i.redd.it/nip02vjjae6i1.png" alt="Tabulakas">
                     </a>
 
+                    <a href="games.html" class="game-cover" data-title="Tabulakas II: RogueClicker">
+                        <img src="https://img.itch.zone/aW1hZ2UvNTU3NDkxMS8zMzY2MDk3Ni5wbmc=/794x1000/ytgcBk.png" alt="Tabulakas II: RogueClicker">
+                    </a>
+
                     <a href="games.html" class="game-cover" data-title="Little Devil">
                         <img src="https://images.igdb.com/igdb/image/upload/t_720p/codvn7.webp" alt="Little Devil">
                     </a>
@@ -649,6 +643,10 @@ footer {
                         <img src="https://i.redd.it/nip02vjjae6i1.png" alt="">
                     </a>
 
+                    <a href="games.html" class="game-cover" data-title="Tabulakas II: RogueClicker" tabindex="-1">
+                        <img src="https://img.itch.zone/aW1hZ2UvNTU3NDkxMS8zMzY2MDk3Ni5wbmc=/794x1000/ytgcBk.png" alt="">
+                    </a>
+
                     <a href="games.html" class="game-cover" data-title="Little Devil" tabindex="-1">
                         <img src="https://images.igdb.com/igdb/image/upload/t_720p/codvn7.webp" alt="">
                     </a>
@@ -671,7 +669,7 @@ footer {
 
         <div class="video-container">
             <iframe
-                src="https://www.youtube-nocookie.com/embed/29qw2rvKLUY"
+                src="https://www.youtube-nocookie.com/embed/pmOaH5Ub6lY"
                 title="Latest Skur Dev video"
                 loading="lazy"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -728,16 +726,14 @@ footer {
 
             <div class="news-entry">
                 <img class="news-image"
-                     src="https://static.nofluffjobs.com/companies/logos/original/av_20220515_233637.png"
-                     alt="Game Jolt">
+                     src="https://img.itch.zone/aW1nLzMzNjYwNjYxLmpwZw==/315x250%23c/vGTnam.jpg"
+                     alt="Tabulakas II: RogueClicker official cover">
 
                 <div class="news-content">
-                    <div class="news-date">03/12/2026</div>
-                    <h3>Game Jolt</h3>
+                    <div class="news-date">11/12/2026</div>
+                    <h3>Tabulakas II Beta</h3>
                     <p>
-                        My games are now available on
-                        Game Jolt, the website where I first
-                        started posting games, I'm @skurdev there.
+                        Tabulakas II: RogueClicker has an official page on Game Jolt and Itch.Io, it's not released yet but you can sign up for beta testing on the Skur Developer Discord
                     </p>
                 </div>
             </div>
